@@ -9,7 +9,7 @@ The Employee Management System is a comprehensive web application designed to st
 *Backend:*
 - **Spring Boot:** The backend of the Employee Management System is built using Spring Boot, a Java-based framework known for its simplicity and ease of use. Spring Boot provides a robust and scalable foundation for developing enterprise-level applications.
 
-
+cmd :
 java "-Dmaven.multiModuleProjectDirectory=$($PWD.Path)" -classpath ".mvn/wrapper/maven-wrapper.jar" org.apache.maven.wrapper.MavenWrapperMain spring-boot:run
 
 
