@@ -1,0 +1,118 @@
+|-- emp_backend
+    |-- .gitignore
+    |-- .mvn
+        |-- wrapper
+            |-- maven-wrapper.jar
+            |-- maven-wrapper.properties
+    |-- mvnw
+    |-- mvnw.cmd
+    |-- pom.xml
+    |-- src
+        |-- main
+            |-- java
+                |-- com
+                    |-- example
+                        |-- demo
+                            |-- adminController
+                                |-- adminController.java
+                            |-- adminModel
+                                |-- adminModel.java
+                            |-- adminRepository
+                                |-- adminRepository.java
+                            |-- controller
+                                |-- EmployeeController.java
+                            |-- EmpBackendApplication.java
+                            |-- exception
+                                |-- ResourceNotFoundException.java
+                            |-- model
+                                |-- Employee.java
+                            |-- repository
+                                |-- EmployeeRepository.java
+            |-- resources
+                |-- application.properties
+        |-- test
+            |-- java
+                |-- com
+                    |-- example
+                        |-- demo
+                            |-- EmpBackendApplicationTests.java
+|-- employee frontend final
+    |-- .editorconfig
+    |-- .gitignore
+    |-- angular.json
+    |-- package.json
+    |-- README.md
+    |-- src
+        |-- app
+            |-- add-employee
+                |-- add-employee.component.css
+                |-- add-employee.component.html
+                |-- add-employee.component.spec.ts
+                |-- add-employee.component.ts
+            |-- admin-login
+                |-- admin-login.component.css
+                |-- admin-login.component.html
+                |-- admin-login.component.spec.ts
+                |-- admin-login.component.ts
+            |-- app-routing.module.ts
+            |-- app.component.css
+            |-- app.component.html
+            |-- app.component.spec.ts
+            |-- app.component.ts
+            |-- app.module.ts
+            |-- employee-list
+                |-- employee-list.component.css
+                |-- employee-list.component.html
+                |-- employee-list.component.spec.ts
+                |-- employee-list.component.ts
+            |-- employee.service.spec.ts
+            |-- employee.service.ts
+            |-- employee.spec.ts
+            |-- employee.ts
+            |-- home
+                |-- home.component.css
+                |-- home.component.html
+                |-- home.component.spec.ts
+                |-- home.component.ts
+            |-- show-details
+                |-- show-details.component.css
+                |-- show-details.component.html
+                |-- show-details.component.spec.ts
+                |-- show-details.component.ts
+            |-- update-employee
+                |-- update-employee.component.css
+                |-- update-employee.component.html
+                |-- update-employee.component.spec.ts
+                |-- update-employee.component.ts
+        |-- assets
+            |-- .gitkeep
+            |-- 1.jpg
+            |-- 2.jpg
+            |-- about-5.webp
+            |-- download.jpg
+            |-- gallery-3.webp
+            |-- gallery-5.webp
+            |-- login.jpg
+            |-- noBgLogin.png
+            |-- team1.jpg
+            |-- team2.jpg
+            |-- team3.jpg
+        |-- favicon.ico
+        |-- index.html
+        |-- main.ts
+        |-- styles.css
+    |-- tsconfig.app.json
+    |-- tsconfig.json
+    |-- tsconfig.spec.json
+|-- README.md
+|-- ScreenShots
+    |-- .img
+    |-- login page.PNG
+    |-- Screenshot (7).png
+    |-- Screenshot (8).png
+    |-- Web capture_11-1-2024_143233_localhost.jpeg
+    |-- Web capture_11-1-2024_143259_localhost.jpeg
+    |-- Web capture_11-1-2024_143359_localhost.jpeg
+    |-- Web capture_11-1-2024_143414_localhost.jpeg
+    |-- Web capture_11-1-2024_143434_localhost.jpeg
+    |-- Web capture_11-1-2024_143456_localhost.jpeg
